@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ALYA AI</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_memory">Memory</string>
+    <string name="nav_models">Models</string>
+    <string name="offline_badge">OFFLINE</string>
+    <string name="portrait_desc">Alya portrait showing %1$s expression</string>
+    <string name="send_message">Send message</string>
+    <string name="composer_placeholder">Say something to Alya…</string>
+    <string name="model_not_loaded_title">Local GGUF Model Not Loaded</string>
+    <string name="model_not_loaded_body">ALYA AI runs strictly offline with zero cloud AI or fake replies. Import a quantized .gguf model (1.5B–3B Q4_K_M recommended for 8GB RAM) in the Models tab to begin live chat.</string>
+    <string name="open_models_action">Open Model Manager</string>
+    <string name="preview_expressions_action">Test Expressions</string>
+    <string name="conversations_title">Local Chats</string>
+    <string name="new_chat">New Chat</string>
+    <string name="delete_all">Delete All</string>
+    <string name="confirm_delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="memory_title">Long-Term Memory</string>
+    <string name="memory_subtitle">Stored locally in Room. Alya only uses memories you approve.</string>
+    <string name="add_memory">Add Memory</string>
+    <string name="import_gguf">Import .GGUF Model</string>
+    <string name="models_title">Local Model Engine</string>
+    <string name="models_subtitle">Optimized for Snapdragon 6 Gen 4 &amp; 8GB RAM</string>
+</resources>
